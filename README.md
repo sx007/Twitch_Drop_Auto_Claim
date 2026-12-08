@@ -19,7 +19,8 @@
 <summary>Установка в Tampermonkey</summary>
 
 Способ 1: Прямая ссылка
-[Прямая ссылка на скрипт]([https://example.com](https://raw.githubusercontent.com/sx007/Userscript_Twitch_Drop_Auto_Claim/refs/heads/main/Twitch_Drop_Auto_Claim.user.js))
+
+[Прямая ссылка на скрипт](https://raw.githubusercontent.com/sx007/Userscript_Twitch_Drop_Auto_Claim/refs/heads/main/Twitch_Drop_Auto_Claim.user.js)
 
 Способ 2: Импорт через панель управления
 1. Нажмите на иконку Tampermonkey в браузере и выберите Панель управления.
