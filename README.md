@@ -15,6 +15,21 @@
 | - Когда настанет время и появится уведомление Twitch Drop в чате, скрипт автоматически нажмёт "Получить". | - When the time comes and the Twitch Drop notification appears in the chat, the script will automatically click "Claim". |
 
 
+<details>
+<summary>Установка в Tampermonkey</summary>
+
+Способ 1: Прямая ссылка
+https://www.tampermonkey.net/script_installation.php#url=https://raw.githubusercontent.com/sx007/Userscript_Twitch_Drop_Auto_Claim/refs/heads/main/Twitch_Drop_Auto_Claim.user.js
+
+Способ 2: Импорт через панель управления
+1. Нажмите на иконку Tampermonkey в браузере и выберите Панель управления.
+2. Перейдите во вкладку Утилиты.
+3. В блоке Импорт по URL вставьте ссылку на скрипт (https://raw.githubusercontent.com/sx007/Userscript_Twitch_Drop_Auto_Claim/refs/heads/main/Twitch_Drop_Auto_Claim.user.js) и нажмите Установить.
+4. Подтвердите установку на открывшейся странице.
+</details>
+
+
+
 ***
 
 # Список изменений:
