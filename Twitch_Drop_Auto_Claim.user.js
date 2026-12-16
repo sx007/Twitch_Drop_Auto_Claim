@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name            Twitch Drop Auto Claim
 // @name:ru         Автоматическое получение Twitch Drops
-// @namespace       https://openuserjs.org/scripts/sx007/Twitch_Drop_Auto_Claim
+// @namespace       https://github.com/sx007/Twitch_Drop_Auto_Claim
 // @version         0.2.0
 // @author          sx007 (Хлибец Иван)
 // @description     The script helps to automatically accept (Claim) Twitch Drop
