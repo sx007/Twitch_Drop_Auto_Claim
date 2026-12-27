@@ -39,7 +39,7 @@ https://raw.githubusercontent.com/sx007/Twitch_Drop_Auto_Claim/refs/heads/main/T
 
 __27-12-2026__ (версия 0.2.1)
 - Добавлен сбор баллов канала
-- 
+
 __20-09-2026__ (версия 0.2.0)
 - Полностью переделан скрипт
 
