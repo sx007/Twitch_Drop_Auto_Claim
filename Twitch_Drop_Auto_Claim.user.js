@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name            Twitch Drop Auto Claim + Channel Points
 // @name:ru         Автоматическое получение Twitch Drops и баллы канала
-// @namespace       https://openuserjs.org/scripts/sx007/Twitch_Drop_Auto_Claim
+// @namespace       https://github.com/sx007/Twitch_Drop_Auto_Claim
 // @version         0.2.1
 // @author          sx007 (Хлибец Иван)
 // @description     The script helps to automatically accept (Claim) Twitch Drop And Channel Points
