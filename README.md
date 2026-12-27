@@ -1,10 +1,10 @@
-# Автоматическое получение Twitch Drops (Twitch Drop Auto Claim)
+# Автоматическое получение Twitch Drops (Twitch Drop Auto Claim) и баллов канала (Channel Points)
 
 Проект был перенесён из https://openuserjs.org/scripts/sx007/Twitch_Drop_Auto_Claim
 
 | Описание (RU) | Description (EN) |
 | --- | --- |
-| - Автоматически нажимает кнопку "Принять" у Twitch Drop, которые появляются в чате трансляции. | - Automatically clicks the "Claim" button on the Twitch Drop that appears in the broadcast chat. |
+| - Автоматически нажимает кнопку "Принять" у Twitch Drop, которые появляются в чате трансляции и собирает баллы канала. | - Automatically clicks the "Claim" button on the Twitch Drop that appears in the broadcast chat and Channel Points. |
 
 ***
 
@@ -37,6 +37,9 @@ https://raw.githubusercontent.com/sx007/Twitch_Drop_Auto_Claim/refs/heads/main/T
 
 # Список изменений:
 
+__27-12-2026__ (версия 0.2.1)
+- Добавлен сбор баллов канала
+- 
 __20-09-2026__ (версия 0.2.0)
 - Полностью переделан скрипт
 
